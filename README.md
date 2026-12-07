@@ -1,10 +1,13 @@
 # unarchived
 
-leftist reading in indonesian, open for everyone. books, zines and texts
-from six open archives — search, read or download from one place.
-no login, no paywall.
+leftist reading in indonesian, open for everyone. one plain column,
+1,340 titles from six open archives — search, read, or open at the
+source. no login, no paywall.
 
 all resources are free — no paywalls, no masters.
+
+v0.2.0: rebuilt from scratch. single column, plain text list, no cards,
+no bottom nav, white base with yellow only as a small accent.
 
 ## sources
 
