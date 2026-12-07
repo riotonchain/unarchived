@@ -16,19 +16,43 @@
 html{scrollbar-gutter:stable}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
 a{color:inherit}
-.wrap{max-width:720px;margin:0 auto;padding:0 20px 90px}
-header{display:flex;align-items:center;justify-content:space-between;padding:22px 0 6px}
-.wordmark{font-size:22px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
-.tbtn{width:30px;height:30px;border:1.5px solid var(--ink);border-radius:50%;background:linear-gradient(90deg,var(--ink) 50%,transparent 50%);cursor:pointer;padding:0}
-.desc{margin:10px 0 0;font-size:15px;color:var(--mut)}
-.desc b{color:var(--ink);font-weight:700}
-#q{display:block;width:100%;margin:26px 0 4px;padding:12px 2px;font:inherit;font-size:20px;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);border-radius:0;outline:none}
-#q::placeholder{color:var(--mut)}
-h2.sec{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:lowercase;color:var(--mut);margin:38px 0 4px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px 90px}
+/* masthead */
+.mast-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:30px 0 12px}
+.wordmark{font-family:var(--serif);font-size:52px;font-weight:700;letter-spacing:-.02em;line-height:1;text-decoration:none}
+.tbtn{width:30px;height:30px;border:1.5px solid var(--ink);border-radius:50%;background:linear-gradient(90deg,var(--ink) 50%,transparent 50%);cursor:pointer;padding:0;flex:none}
+.rule-thick{border-top:3px solid var(--ink)}
+.rule-thin{border-top:1px solid var(--line)}
+.dateline{display:flex;align-items:baseline;justify-content:space-between;gap:6px 18px;flex-wrap:wrap;padding:9px 0;font-size:13px;color:var(--mut)}
+.dateline .tagline{color:var(--ink)}
+/* kickers + section heads */
+.kicker{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--mut);margin:36px 0 0}
+.kicker .hl{background:var(--acc);color:var(--ink);padding:1px 5px}
+h2.sec{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.2;margin:8px 0 4px}
 .count{font-size:13px;color:var(--mut);margin:0 0 4px}
-.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+/* search */
+#q{display:block;width:100%;margin:18px 0 4px;padding:12px 2px;font:inherit;font-size:19px;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);border-radius:0;outline:none}
+#q::placeholder{color:var(--mut)}
+/* lead feature */
+.row{cursor:pointer}
+.row.lead{display:grid;grid-template-columns:1fr 168px;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.row.lead h3{font-family:var(--serif);font-size:34px;font-weight:700;line-height:1.12;margin:8px 0 0;letter-spacing:-.01em}
+.row.lead:hover h3{text-decoration:underline}
+.row.lead .deck{font-family:var(--serif);font-size:18px;line-height:1.5;margin:12px 0}
+.row.lead .meta{font-size:13px;color:var(--mut)}
+.row.lead .k{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--mut)}
+.row.lead .k .hl{background:var(--acc);color:var(--ink);padding:1px 5px}
+.cover-lg{width:168px;height:auto;display:block;border:1px solid var(--line)}
+.cover-ph-lg{width:168px;min-height:220px;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-weight:700;font-size:14px;line-height:1.4}
+/* secondary picks */
+.row.pick2{display:block;padding:20px 0;border-bottom:1px solid var(--line)}
+.row.pick2 h3{font-family:var(--serif);font-size:23px;font-weight:700;line-height:1.25;margin:0 0 4px}
+.row.pick2:hover h3{text-decoration:underline}
+.row.pick2 .meta{font-size:13px;color:var(--mut)}
+/* catalog rows */
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 2px;border-bottom:1px solid var(--line)}
 .row:hover h3{text-decoration:underline}
-.row h3{margin:0;font-size:17px;font-weight:700;line-height:1.35}
+.row h3{margin:0;font-family:var(--serif);font-size:20px;font-weight:700;line-height:1.35}
 .row .meta{margin-top:3px;font-size:13px;color:var(--mut)}
 .row .tag{flex:none;font-size:12px;color:var(--mut);white-space:nowrap}
 .row .tag.read{color:var(--ink);background:var(--acc);padding:1px 5px}
@@ -42,7 +66,7 @@ h2.sec{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:lowerca
 .bform{display:flex;gap:10px;margin-top:14px}
 .bform input{flex:1;font:inherit;font-size:15px;padding:10px 2px;border:0;border-bottom:1.5px solid var(--ink);background:transparent;color:var(--ink);outline:none}
 .bform button,.btn{font:inherit;font-size:14px;background:var(--ink);color:var(--bg);border:0;padding:9px 16px;cursor:pointer}
-.about p{font-size:15px;margin:10px 0}
+.about p{font-family:var(--serif);font-size:17px;line-height:1.6;margin:10px 0}
 footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
 /* reader */
 #reader{position:fixed;inset:0;background:var(--bg);z-index:50;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch}
@@ -55,7 +79,7 @@ footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-si
 .rwrap{max-width:680px;margin:0 auto;padding:26px 20px 120px}
 .cover{max-width:190px;height:auto;display:block;margin:0 0 22px;border:1px solid var(--line)}
 .cover-ph{max-width:190px;min-height:130px;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;margin:0 0 22px;font-weight:700;font-size:15px;line-height:1.4}
-.rwrap h1{font-size:27px;line-height:1.25;margin:0 0 6px;font-weight:800;letter-spacing:-.01em}
+.rwrap h1{font-family:var(--serif);font-size:30px;line-height:1.25;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
 .rwrap .rmeta{font-size:14px;color:var(--mut);margin:0 0 18px}
 .rlinks{font-size:14px;margin:0 0 26px;display:flex;gap:18px;flex-wrap:wrap}
 .rlinks a{text-decoration:underline;text-underline-offset:3px}
@@ -69,8 +93,12 @@ footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-si
 #selbar .dot{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.7);cursor:pointer;padding:0}
 #selbar .bm{font:inherit;font-size:13px;background:none;border:0;color:var(--bg);cursor:pointer;padding:0 2px}
 @media (max-width:560px){
+  .wordmark{font-size:40px}
+  .row.lead{grid-template-columns:1fr}
+  .row.lead h3{font-size:28px}
+  .cover-lg,.cover-ph-lg{width:150px;min-height:170px}
   #rbody{font-size:18px}
-  .rwrap h1{font-size:23px}
+  .rwrap h1{font-size:24px}
   #q{font-size:18px}
 }
 </style>
@@ -78,40 +106,51 @@ footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-si
 <body>
 <div class="wrap">
   <header>
-    <a class="wordmark" href="#" onclick="return false">unarchived.</a>
-    <button class="tbtn" id="themeBtn" title="switch theme" aria-label="switch theme"></button>
+    <div class="mast-top">
+      <a class="wordmark" href="#" onclick="return false">unarchived.</a>
+      <button class="tbtn" id="themeBtn" title="switch theme" aria-label="switch theme"></button>
+    </div>
+    <div class="rule-thick"></div>
+    <div class="dateline"><span id="today"></span><span class="tagline">leftist reading, free for everyone.</span><span>1,340 titles &middot; six archives</span></div>
+    <div class="rule-thin"></div>
   </header>
-  <p class="desc">leftist reading, free for everyone. <b>1,340 titles</b> from six open archives — search, read, or open at the source.</p>
 
-  <input id="q" type="search" placeholder="search titles, authors…" autocomplete="off" aria-label="search">
+  <div class="kicker"><span class="hl">search the shelf</span></div>
+  <input id="q" type="search" placeholder="search titles, authors&hellip;" autocomplete="off" aria-label="search">
 
-  <h2 class="sec">today&rsquo;s picks</h2>
-  <div id="picks"></div>
+  <div class="kicker"><span class="hl">today&rsquo;s picks</span></div>
+  <div id="lead"></div>
+  <div id="seconds"></div>
+  <div id="morePicks"></div>
 
-  <h2 class="sec">catalog</h2>
+  <div class="kicker"><span class="hl">the shelf</span></div>
+  <h2 class="sec" id="shelfHead">all titles</h2>
   <p class="count" id="count"></p>
   <div class="frow" id="srcFilters"></div>
   <div class="frow" id="catFilters"></div>
   <div id="list"></div>
 
+  <div class="kicker"><span class="hl">saved</span></div>
   <h2 class="sec">bookmarks</h2>
   <div id="marks"></div>
 
+  <div class="kicker"><span class="hl">notice board</span></div>
   <h2 class="sec">board</h2>
   <div id="board-list"></div>
   <form class="bform" id="boardForm">
-    <input id="boardInput" maxlength="280" placeholder="say something, or drop a title…" autocomplete="off">
+    <input id="boardInput" maxlength="280" placeholder="say something, or drop a title&hellip;" autocomplete="off">
     <button type="submit">post</button>
   </form>
-  <p class="count">demo — posts live in this browser only.</p>
+  <p class="count">demo &mdash; posts live in this browser only.</p>
 
-  <h2 class="sec">about</h2>
+  <div class="kicker"><span class="hl">about</span></div>
+  <h2 class="sec">what is this</h2>
   <div class="about">
     <p>unarchived is a small shelf of leftist reading in indonesian. books, zines, and old texts from six open archives, all in one place.</p>
-    <p>read here when the text is on the shelf, or follow the link to the source when it isn&rsquo;t. everything here is free — no paywalls, no masters.</p>
+    <p>read here when the text is on the shelf, or follow the link to the source when it isn&rsquo;t. everything here is free &mdash; no paywalls, no masters.</p>
   </div>
 
-  <footer>unarchived. 1,340 titles · six archives · no login, no tracking.</footer>
+  <footer>unarchived. 1,340 titles &middot; six archives &middot; no login, no tracking.</footer>
 </div>
 
 <div id="reader" role="dialog" aria-label="reader">
@@ -161,6 +200,44 @@ function rowHtml(i){
     '</div></div>' + tag + '</div>';
 }
 
+function leadHtml(i){
+  var e = DATA[i];
+  var cov = "";
+  if (e[7]) cov = '<img class="cover-lg" src="' + esc(e[7]) + '" alt="" loading="lazy" onerror="this.style.display=\'none\';document.getElementById(\'leadPh\').style.display=\'flex\'">' + '<div class="cover-ph-lg" id="leadPh" style="display:none">' + esc(e[0]) + '</div>';
+  else cov = '<div class="cover-ph-lg">' + esc(e[0]) + '</div>';
+  return '<article class="row lead" data-i="' + i + '"><div><div class="k"><span class="hl">featured</span></div><h3>' + esc(e[0]) + '</h3><p class="deck" id="leadDeck">loading&hellip;</p><div class="meta">' +
+    esc(e[1] || "unknown") + " &middot; " + esc(shortSrc(e[2])) + " &middot; " + esc(e[3]) +
+    '</div></div>' + cov + '</article>';
+}
+
+function secHtml(i){
+  var e = DATA[i];
+  return '<article class="row pick2" data-i="' + i + '"><h3>' + esc(e[0]) + '</h3><div class="meta">' +
+    esc(e[1] || "unknown") + " &middot; " + esc(shortSrc(e[2])) + " &middot; " + esc(e[3]) +
+    '</div></article>';
+}
+
+function loadLeadDeck(){
+  var i = PICKS[0], e = DATA[i], el = $("#leadDeck");
+  if (!el) return;
+  if (e[4] < 0){ el.textContent = "not on the shelf yet \u2014 tap to open at the source."; return; }
+  fetch("assets/teks/" + e[4] + ".json").then(function(r){ return r.json(); }).then(function(t){
+    var paras = t.p || [];
+    var first = "";
+    for (var k = 0; k < paras.length; k++){
+      var p = paras[k];
+      if (/^#/.test(p)) continue;
+      var clean = p.replace(/\*+/g, "").trim();
+      if (clean.length < 40) continue;
+      first = clean;
+      break;
+    }
+    if (!first){ el.textContent = "full text on the shelf \u2014 tap to read."; return; }
+    if (first.length > 220){ first = first.slice(0, 220); var sp = first.lastIndexOf(" "); if (sp > 120) first = first.slice(0, sp); first += "\u2026"; }
+    el.textContent = first;
+  }).catch(function(){ el.textContent = "full text on the shelf \u2014 tap to read."; });
+}
+
 function filtered(){
   var q = state.q.toLowerCase();
   var out = [];
@@ -185,12 +262,19 @@ function renderFilters(){
 
 function renderList(){
   var idx = filtered();
+  var parts = [];
+  if (state.src !== "all") parts.push(shortSrc(state.src));
+  if (state.cat !== "all") parts.push(state.cat);
+  $("#shelfHead").textContent = parts.length ? parts.join(" \u00b7 ") : "all titles";
   $("#count").textContent = fmt(idx.length) + " of " + fmt(DATA.length) + " titles";
   $("#list").innerHTML = idx.length ? idx.map(rowHtml).join("") : '<div class="empty">nothing found. try another word.</div>';
 }
 
 function renderPicks(){
-  $("#picks").innerHTML = PICKS.map(rowHtml).join("");
+  $("#lead").innerHTML = leadHtml(PICKS[0]);
+  $("#seconds").innerHTML = PICKS.slice(1, 4).map(secHtml).join("");
+  $("#morePicks").innerHTML = PICKS.slice(4).map(rowHtml).join("");
+  loadLeadDeck();
 }
 
 function renderMarks(){
@@ -243,7 +327,7 @@ function openReader(i){
   $("#rhead").innerHTML = coverHtml +
     '<h1>' + esc(e[0]) + '</h1><p class="rmeta">' + esc(e[1] || "unknown") + " &middot; " + esc(shortSrc(e[2])) + " &middot; " + esc(e[3]) + '</p><div class="rlinks">' + links + '</div>';
   $("#readerBm").innerHTML = saved ? "&#9733; saved" : "&#9734; save";
-  $("#rbody").innerHTML = '<p class="notyet">loading…</p>';
+  $("#rbody").innerHTML = '<p class="notyet">loading&hellip;</p>';
   $("#reader").classList.add("open");
   document.body.style.overflow = "hidden";
   $("#reader").scrollTop = 0;
@@ -374,6 +458,7 @@ $("#themeBtn").addEventListener("click", function(){
 });
 
 /* init */
+$("#today").textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).toLowerCase();
 document.documentElement.dataset.theme = store.get("theme", "light");
 renderFilters(); renderPicks(); renderList(); renderMarks(); renderBoard();
 </script>

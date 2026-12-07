@@ -1,13 +1,15 @@
 # unarchived
 
-leftist reading in indonesian, open for everyone. one plain column,
-1,340 titles from six open archives — search, read, or open at the
-source. no login, no paywall.
+leftist reading in indonesian, open for everyone. an editorial front
+page — one big lead, a few picks, then the shelf: 1,340 titles from
+six open archives. search, read, or open at the source. no login, no
+paywall.
 
 all resources are free — no paywalls, no masters.
 
-v0.2.0: rebuilt from scratch. single column, plain text list, no cards,
-no bottom nav, white base with yellow only as a small accent.
+v0.3.0: editorial redesign. masthead with dateline, featured lead with
+a standfirst pulled from the text, secondary picks, then the shelf.
+white base with yellow only as a small accent.
 
 ## sources
 
