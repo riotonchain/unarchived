@@ -656,6 +656,9 @@ function onSel(){
 }
 document.addEventListener("mouseup", function(){ setTimeout(onSel, 10); });
 document.addEventListener("touchend", function(){ setTimeout(onSel, 300); });
+var selTimer;
+document.addEventListener("selectionchange", function(){ clearTimeout(selTimer); selTimer = setTimeout(onSel, 120); });
+$("#reader").addEventListener("scroll", hideSelbar, { passive: true });
 function saveHighlight(color){
   if (!selCtx || current < 0) return;
   var all = store.get("highlights", {});
